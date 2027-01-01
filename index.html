@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt" class="modo-contagem">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111312">
+    <meta name="description" content="Portfólio de Júlio Braga | Estudante de programação">
+    <link rel="icon" href="favicon.ico">
+    <title>Portfólio de Júlio Braga</title>
+    <link rel="stylesheet" href="index.css">
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b69164cd73324f5fac2474abf47aefae"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body class="modo-contagem">
+    <main>
+        <section id="contagem" class="contagem" aria-labelledby="titulo-contagem">
+            <h1 id="titulo-contagem">O meu portfólio<br>começa em breve.</h1>
+            <br>
+            <div id="relogio" aria-label="Contagem decrescente para 1 de janeiro de 2027"></div>
+        </section>
+
+        <div id="portfolio" class="portfolio" hidden>
+            <header class="topo">
+                <a class="marca" href="#inicio" aria-label="Início"> &lt;<span>Júlio Braga</span>/&gt;</a>
+                <button class="menu-mobile" type="button" aria-label="Abrir menu" aria-controls="navegacao-principal" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav id="navegacao-principal" aria-label="Navegação principal">
+                    <a href="#sobre">Sobre</a>
+                    <a href="#projetos">Projetos</a>
+                    <a href="#competencias">Competências</a>
+                    <a class="nav-contacto" href="#contacto">Contacto <span>↗</span></a>
+                </nav>
+            </header>
+
+            <section id="inicio" class="hero">
+                <div class="hero-texto">
+                    <p class="etiqueta"><span class="ponto"></span> DISPONÍVEL</p>
+                    <h1>Olá, sou o<br><span class="nome">Júlio Braga</span><span class="cursor">.</span></h1>
+                    <p class="hero-descricao">Estudante de programação e informática.</p>
+                    <div class="hero-acoes">
+                        <a class="botao botao-principal" href="#projetos">Explorar projetos</a>
+                        <a class="botao botao-secundario" href="#contacto">Vamos conversar <span>↗</span></a>
+                    </div>
+                    <p class="localizacao"><span>⌖</span>Porto, Portugal</p>
+                </div>
+                <div class="cartao-perfil" aria-label="Espaço para a fotografia ou ilustração do estudante">
+                    <div class="cartao-grelha"></div>
+                    <span class="perfil-simbolo">&lt;/&gt;</span>
+                    <span class="perfil-legenda"></span>
+                    <span class="perfil-numero"></span>
+                    <span class="perfil-estrelas">✳</span>
+                </div>
+            </section>
+
+            <section id="sobre" class="secao sobre">
+                <div class="titulo-secao">
+                    <p class="etiqueta">01 / SOBRE MIM</p>
+                    <h2>A aprender.<br>A criar. <br><span>A evoluir.</span></h2>
+                </div>
+                <div class="sobre-texto">
+                    <p>Sou estudante de programação com interesse em web design e gestão de base de dados. Gosto de perceber como as coisas funcionam e de transformar ideias em experiências digitais úteis.</p>
+                    <p>Neste momento, estou a aprender programação e hardware. Este portfólio é um registo do meu percurso e dos projetos que tenho desenvolvido.</p>
+                    <a class="texto-link" href="#contacto">Mais sobre mim <span>↗</span></a>
+                </div>
+            </section>
+
+            <section id="projetos" class="secao projetos">
+                <div class="cabecalho-projetos">
+                    <div class="titulo-secao">
+                        <p class="etiqueta">02 / TRABALHO SELECIONADO</p>
+                        <h2>Pequenas ideias.<br><span>Projetos reais.</span></h2>
+                    </div>
+                </div>
+                <div class="filtros" role="group" aria-label="Filtrar projetos">
+                    <button class="filtro ativo" type="button" data-filtro="todos" aria-pressed="true">Todos <span>04</span></button>
+                    <button class="filtro" type="button" data-filtro="web" aria-pressed="false">Web</button>
+                    <button class="filtro" type="button" data-filtro="python" aria-pressed="false">Python</button>
+                    <button class="filtro" type="button" data-filtro="outro" aria-pressed="false">Outros</button>
+                </div>
+                <div class="grelha-projetos">
+                    <article class="projeto" data-categoria="web">
+                        <div class="projeto-imagem imagem-lima"><span class="imagem-tag"></span><span class="imagem-grafico">Aa<span>✳</span></span></div>
+                        <div class="projeto-info"><div><p class="projeto-tipo">WEBSITE</p><h3>AGR. 95 MAIA WEBSITE</h3></div><a href="https://github.com/Julio-351/site-agrupamento-95-maia" aria-label="Website 95 Maia">↗</a></div>
+                        <p class="projeto-descricao">Website do Agrupamento95 Maia</p>
+                        <div class="tecnologias"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                    </article>
+                    <article class="projeto" data-categoria="python">
+                        <div class="projeto-imagem imagem-lilas"><span class="imagem-tag"></span><span class="imagem-grafico grafico-terminal">&gt;_</span></div>
+                        <div class="projeto-info"><div><p class="projeto-tipo">TERMINAL</p><h3>QR CODE GENERATOR</h3></div><a href="https://github.com/Julio-351/QR-code-generator" aria-label="QR code generator">↗</a></div>
+                        <p class="projeto-descricao">Gerador de códigos QR no terminal</p>
+                        <div class="tecnologias"><span>PYTHON</span><span>TERMINAL</span></div>
+                    </article>
+                    <article class="projeto" data-categoria="web">
+                        <div class="projeto-imagem imagem-azul"><span class="imagem-tag"></span><span class="imagem-grafico grafico-browser"><i></i><i></i><i></i><b>[]</b></span></div>
+                        <div class="projeto-info"><div><p class="projeto-tipo">WEBSITE</p><h3>MY PROFESSIONAL PORTFOLIO</h3></div><a href="https://portfoliojuliobraga.pages.dev" aria-label="Portfólio de Júlio Braga">↗</a></div>
+                        <p class="projeto-descricao">Mostra os meus projetos e formas de me contactar</p>
+                        <div class="tecnologias"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                    </article>
+                    <article class="projeto" data-categoria="outro">
+                        <div class="projeto-imagem imagem-laranja"><span class="imagem-tag"></span><span class="imagem-grafico grafico-brackets">{ }</span></div>
+                        <div class="projeto-info"><div><p class="projeto-tipo">WEB PLATFORM (local)</p><h3>CLASSIO</h3></div><a href="https://classio.pages.dev" aria-label="Classio">↗</a></div>
+                        <p class="projeto-descricao">Sistema de gestão escolar para alunos do ensino secundário em Portugal</p>
+                        <div class="tecnologias"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="competencias" class="secao competencias">
+                <div class="titulo-secao">
+                    <p class="etiqueta">03 / A MINHA CAIXA DE FERRAMENTAS</p>
+                    <h2>Em constante<br><span>aprendizagem.</span></h2>
+                </div>
+                <div class="competencias-conteudo">
+                    <p>A tecnologia que tenho explorado até agora. A lista cresce à medida que vou aprendendo.</p>
+                    <div class="lista-competencias">
+                        <div><span>01</span><strong>C++</strong><span class="nivel">60%</span></div>
+                        <div><span>02</span><strong>Python</strong><span class="nivel">32%</span></div>
+                        <div><span>03</span><strong>WEB development</strong><span class="nivel">56%</span></div>
+                        <div><span>04</span><strong>Data Base Manegement</strong><span class="nivel">12%</span></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="chamada">
+                <h2>Vamos criar<br><span>alguma coisa?</span></h2>
+                <a class="botao botao-principal" href="mailto:juliobraga.public@gmail.com">Diz olá <span>↗</span></a>
+                <span class="chamada-estrela">✳</span>
+            </section>
+
+            <footer id="contacto" class="rodape">
+                <div><p class="etiqueta">04 / REDES SOCIAIS</p><h2>Vamos falar.</h2><a class="email" href="mailto:juliobraga.public@gmail.com">juliobraga.public@gmail.com <span>↗</span></a></div>
+                <div class="redes"><a href="https://github.com/Julio-351">GitHub ↗</a><a href="https://www.linkedin.com/in/juliobraga351">LinkedIn ↗</a><a href="https://instagram.com/juli0braga">Instagram ↗</a></div>
+                <div class="rodape-fim"><span>&copy; JÚLIO BRAGA 2027</span><a href="#inicio">VOLTAR AO TOPO ↑</a><span></span></div>
+            </footer>
+        </div>
+    </main>
+    <script src="script.js?v=2"></script>
+</body>
+</html>
